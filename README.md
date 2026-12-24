@@ -50,6 +50,30 @@ It stores no names, no emails and nothing after you quit. You tell me.
 **Can I cancel?**
 Please stand on the marked area.
 
+## Contributing: COME WITH ME IF YOU WANT TO COMMIT
+
+1. Fork this repo and create a branch.
+2. Change `crm.arnoldc`. All the logic stays in ArnoldC. No escaping to a sensible language.
+3. Compile it and try every menu option, including the wrong ones:
+   ```
+   java -jar ArnoldC.jar crm.arnoldc && java crm
+   ```
+4. Open a pull request. Say what you changed and paste the output.
+
+Found a bug or have an idea? [Open an issue](https://github.com/volkodavs/sales-terminator/issues).
+
+**Good first missions**
+
+- Let the user say how much the leaving customer was paying, instead of using the average.
+- Add an "upgrade customer" command that raises the revenue.
+- Add more quotes. There are never enough quotes.
+
+**Before you start**
+
+- ArnoldC only has whole numbers. No text, no decimals, no lists.
+- Do not write a number above 32767 in the code. The compiler silently turns it into a different one.
+- The keywords are listed in the [ArnoldC wiki](https://github.com/lhartikk/ArnoldC/wiki/ArnoldC).
+
 ## License
 
 [MIT](LICENSE). If it breaks, `TALK TO THE HAND`.
