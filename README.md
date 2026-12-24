@@ -1,6 +1,6 @@
 # 🕶️ SALES-TERMINATOR
 
-![A tiny customer says "I want to cancel." Cartoon Arnold presses the calculator on his belt, a trapdoor opens, and he says "They won't be back."](sales-terminator.gif)
+![A tiny customer says "I want to cancel my order." Cartoon Arnold presses the calculator on his belt, a trapdoor opens, and he says "They won't be back."](sales-terminator.gif)
 
 Everyone is vibe coding the next Salesforce. So I did too.
 
