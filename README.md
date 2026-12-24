@@ -48,7 +48,7 @@ It loads faster.
 It stores no names, no emails and nothing after you quit. You tell me.
 
 **Can I cancel?**
-Please stand on the marked area.
+Yes. Once.
 
 ## Contributing: COME WITH ME IF YOU WANT TO COMMIT
 
